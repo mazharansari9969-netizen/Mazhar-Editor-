@@ -1,0 +1,28 @@
+{
+  "title": "The Last Cut",
+  "aspect_ratio": "9:16",
+  "resolution": "1080p",
+  "style": "Cinematic, teal monitor glow against warm amber desk-lamp light, deep shadows, shallow depth of field, soft film grain. Consistent character: man in his mid-20s, short black hair, light stubble, oversized charcoal hoodie with sleeves pushed up, thin silver ring on right hand. No text distortion, no deformation.",
+  "shots": [
+    {
+      "id": "s1_eyes",
+      "duration": 5,
+      "prompt": "Extreme close-up at eye level on a tired young video editor's eyes at 2am, a glowing editing timeline reflected in his pupils. He blinks once and his focus sharpens. Slow push-in. Rain softly streaking a window out of focus behind him."
+    },
+    {
+      "id": "s2_cut",
+      "duration": 5,
+      "prompt": "Over-the-shoulder close-up onto a mechanical keyboard and a wide monitor showing a video editing timeline. His fingers tap two keys, the playhead snaps to a cut and bold white captions pop onto the video clip on screen. Locked-off camera."
+    },
+    {
+      "id": "s3_render",
+      "duration": 5,
+      "prompt": "Medium shot from the front, low angle: the young editor leans back in his chair and presses Enter. A render progress bar on the monitor fills from left to right while rain streaks the window behind him and blurred city lights glow outside. Slow dolly back."
+    },
+    {
+      "id": "s4_dawn",
+      "duration": 5,
+      "prompt": "Close-up on a smartphone in his hand playing a vertical reel with heart icons floating up the screen, then rack focus to his face as he breaks into a slow, quiet smile. Pale gold dawn light spills through the window behind him, the rain has stopped."
+    }
+  ]
+}
